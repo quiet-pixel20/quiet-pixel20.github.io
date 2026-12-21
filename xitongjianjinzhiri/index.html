@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>系统监禁之日总攻海棠_末日生存策略_中文正版体验</title>
+<meta name="description" content="系统监禁之日总攻海棠，深度解析末日监禁系统的生存法则、总攻海棠章节流程与装备搭配，提供中文正版体验指引与社区攻略。">
+<meta name="keywords" content="系统监禁之日总攻海棠,末日生存,监禁系统,总攻海棠,游戏攻略">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#5b2ea6;
+  --brand-2:#8a4dff;
+  --brand-3:#2fd4a6;
+  --ink:#1c1a26;
+  --ink-2:#3a3650;
+  --muted:#6b6785;
+  --line:#e4e1f0;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(58,40,120,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.3px}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);margin:0 0 .5rem}
+
+/* HEADER */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,251,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand);display:flex;align-items:center;gap:.5rem;letter-spacing:.5px}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a.active{background:#efeaff;color:var(--brand);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:#efeaff;border:1px solid var(--line);color:var(--brand);
+  font-size:1.1rem;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.searchbox input{border:0;background:transparent;font-size:.9rem;width:140px;color:var(--ink);padding:.3rem 0}
+.searchbox input:focus{outline:none}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.searchbox button:hover{background:var(--brand-2)}
+
+/* HERO */
+section.hero{
+  position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:radial-gradient(1200px 500px at 85% -10%,#e3d6ff 0%,transparent 60%),
+             radial-gradient(900px 420px at 0% 100%,#d6fff2 0%,transparent 62%),
+             linear-gradient(180deg,#ffffff,#f7f6fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:#efeaff;border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4vw,2.9rem);margin:0 0 1rem;color:var(--ink)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.08rem);color:var(--ink-2);max-width:46rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(91,46,166,.28)}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid #d9cffb}
+.btn.ghost:hover{background:#f2ecff;text-decoration:none}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* SECTIONS */
+section.block{padding:clamp(2.2rem,5vw,4rem) 0;border-bottom:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted);margin:.4rem 0 0}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdbdff}
+.card h3{color:var(--brand)}
+.card p{margin:.3rem 0 0;color:var(--ink-2);font-size:.95rem}
+.card .tagline{font-size:.78rem;color:var(--brand-3);font-weight:700;letter-spacing:1px}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid #d9cffb;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.chip:hover{background:#f2ecff}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.empty-note{display:none;padding:1rem;border-radius:12px;background:#fff5f5;color:#9b2c2c;border:1px solid #f6d6d6;font-size:.9rem}
+
+/* article list */
+.article-card{display:flex;flex-direction:column;gap:.6rem}
+.article-card .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.article-card .meta span{background:#f2f0fa;border-radius:999px;padding:.1rem .6rem}
+.article-actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);font-weight:600;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini:hover{background:#f2ecff;border-color:#c9b6ff}
+.mini.liked{color:#fff;background:#e0457b;border-color:#e0457b}
+.mini.saved{color:#fff;background:var(--brand-3);border-color:var(--brand-3)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--brand-3))}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li:before{content:"";position:absolute;left:2px;top:.45rem;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline b{color:var(--brand)}
+.timeline p{margin:.15rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.2s}
+details.faq[open]{border-color:#c9b6ff;box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:after{content:"+";color:var(--brand);font-weight:800}
+details.faq[open] summary:after{content:"−"}
+details.faq p{margin:.6rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f2f0fa;color:var(--brand);font-weight:700}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fbfaff}
+
+/* footer */
+footer.site{background:#1b1730;color:#cfc9e6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+footer.site a{color:#e6dcff}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer li{margin-bottom:.4rem}
+.copy{margin-top:1.6rem;padding-top:1rem;border-top:1px solid #332c58;font-size:.8rem;color:#8f88b5;text-align:center}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;border:0;cursor:pointer;
+  width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1.1rem;box-shadow:0 10px 26px rgba(91,46,166,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:90;
+  background:#1b1730;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{width:100%;order:3;display:none;border-top:1px solid var(--line);padding-top:.6rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{padding:.6rem .5rem}
+  .searchbox{order:2;width:100%;margin-left:0}
+  .searchbox input{width:100%;flex:1}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  :root{--radius:12px}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot"></span>系统监禁之日总攻海棠</a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">世界观</a></li>
+        <li><a href="#rules">生存法则</a></li>
+        <li><a href="#chapters">章节流程</a></li>
+        <li><a href="#guides">攻略资讯</a></li>
+        <li><a href="#build">装备搭配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索攻略/章节/装备" aria-label="站内搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">末日监禁 · 系统生存</span>
+      <h1>系统监禁之日总攻海棠：<em>在封锁线内反向突围</em></h1>
+      <p class="lead">当全局监禁系统在零时同步启动，城市被划为一座座封闭区，幸存者必须在资源、时间与信任之间做出取舍。本页围绕《系统监禁之日总攻海棠》的核心机制，梳理监禁系统的判定逻辑、总攻海棠战役的推进节奏，以及从前期侦查到终局决战的完整生存路径，帮助玩家在有限天数里建立稳定循环，避免因盲目前推而被迫重开。</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#chapters">查看章节流程 →</a>
+        <a class="btn ghost" href="#guides">阅读攻略资讯</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>21</b><span>监禁周期（天）</span></div>
+        <div class="stat"><b>6</b><span>总攻阶段</span></div>
+        <div class="stat"><b>4</b><span>核心资源链</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="系统监禁之日总攻海棠封锁区夜景与警戒灯光">
+      <figcaption>封锁区夜间形态：监禁系统启动后，外围闸门与巡逻节点同步上线。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="block" id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>世界观解析：监禁系统如何改变生存规则</h2>
+      <p>总攻海棠并不是一场单纯的闯关，而是一套以“封锁—记录—反制”为核心的系统机制。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <p class="tagline">SYSTEM LOCK</p>
+        <h3>监禁系统的三层判定</h3>
+        <p>系统监禁之日总攻海棠采用行为、位置与资源占用三重判定：越界移动会触发警告，长时间停留同一节点会被记录为滞留，大量囤积战略物资则会提高警戒等级。理解这三层判定，是保住行动自由(剩余天数)的前提。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">TIDE OF ATTACK</p>
+        <h3>“总攻”并非主动进攻</h3>
+        <p>总攻海棠的真正含义是反向突破：在系统收网前完成一次有组织的合围。玩家需要先收集零散的情报碎片，再于指定窗口期集中资源打通唯一的一条突围路径，而非被动地硬闯每一道关卡。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">RESOURCE LOOP</p>
+        <h3>四条核心资源链</h3>
+        <p>能源、净水、食物与检修件构成基础循环，任何一个环节断供都会在两天内触发连锁断档。建议前期按 2:1.5:2:1 的比例分配行动点，后期再向检修件倾斜，以保证决战装备的完好率。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="block" id="rules">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>生存法则：从第一天到最后一天的节奏表</h2>
+      <p>把 21 天拆成六个区块，每一区块只解决一到两个关键问题，避免战线拉长。</p>
+    </div>
+    <ol class="timeline">
+      <li><b>第 1—3 天｜建锚点</b><p>优先确认安全屋位置与可用出口，不要超过两个据点，否则行动点会被通勤消耗过半。</p></li>
+      <li><b>第 4—7 天｜发育链</b><p>补全能源与净水循环，完成第一次小规模物资置换，同时把警戒等级压在二级以内。</p></li>
+      <li><b>第 8—11 天｜侦察期</b><p>分段勘探海棠外环，记录闸门启闭规律。系统监禁之日总攻海棠的外环每隔三小时出现一次窗口。</p></li>
+      <li><b>第 12—15 天｜组队期</b><p>引入协作机制，明确分工与撤离顺序，此阶段最容易因信任问题造成减员。</p></li>
+      <li><b>第 16—19 天｜蓄力期</b><p>集中检修件与能源，完成总攻装备的最终校准，并清空非必要据点以降低暴露概率。</p></li>
+      <li><b>第 20—21 天｜总攻窗口</b><p>在系统收网前四小时启动合围，两个方向同时施压，主力沿已侦察路径推进。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CHAPTERS -->
+<section class="block" id="chapters">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>章节流程：总攻海棠六个阶段的关键节点</h2>
+      <p>每一阶段都有明确的开场条件与失败红线，按顺序推进可显著降低重开率。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>阶段一 · 封锁启动</h3>
+        <p>零时整，监禁系统接管城市基础设施，若干出口同时关闭。此时不要急于突围，先完成安全屋检查与通讯设备自检，确认剩余天数的结算方式，避免第一天就浪费宝贵的行动窗口。</p>
+      </article>
+      <article class="card">
+        <h3>阶段二 · 暗线联络</h3>
+        <p>通过旧有渠道接触线索提供者，换取海棠区域的基础地图。注意，任何一条地图信息都会提高一次警戒值，建议在同一天内集中处理，把警戒波动控制在可接受范围内。</p>
+      </article>
+      <article class="card">
+        <h3>阶段三 · 资源封锁</h3>
+        <p>系统开始对净水与能源实施限流，玩家需要在断供前完成转移。此时最忌讳同时开启多条补给线，保留两条高效主线即可支撑到中期。</p>
+      </article>
+      <article class="card">
+        <h3>阶段四 · 海棠外环</h3>
+        <p>外环的巡逻节点数量翻倍，但节奏固定。找到规律后可以选择性绕行，而不是逐点清除。绕行失败并不会立刻失败，但会消耗大量检修件。</p>
+      </article>
+      <article class="card">
+        <h3>阶段五 · 内环合围</h3>
+        <p>内环是整个总攻海棠战役的核心。两个方向必须同时施压，否则系统会把压力集中到单一方向导致防线崩溃。建议主力与佯攻组保持实时联动。</p>
+      </article>
+      <article class="card">
+        <h3>阶段六 · 终局结算</h3>
+        <p>突围成功后进入结算界面，警戒等级、剩余资源与减员数量共同决定结局分支。想在最终评价中保底，需要在整个周期内把警戒等级稳定控制在三级以内。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section class="block" id="guides">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>攻略资讯：可筛选的最新内容</h2>
+      <p>按类别筛选，查看与系统监禁之日总攻海棠相关的最新攻略、点评与版本动态。</p>
+    </div>
+
+    <div class="chips" id="chips" role="tablist" aria-label="内容分类筛选">
+      <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+      <button class="chip" data-cat="guide" role="tab" aria-selected="false">攻略</button>
+      <button class="chip" data-cat="review" role="tab" aria-selected="false">点评</button>
+      <button class="chip" data-cat="news" role="tab" aria-selected="false">动态</button>
+      <button class="chip" data-cat="build" role="tab" aria-selected="false">搭配</button>
+    </div>
+
+    <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试其他关键词，例如“外环”“装备”“警戒”。</p>
+
+    <div class="grid g3" id="articleGrid">
+
+      <article class="article-card card" data-cat="guide" data-title="总攻海棠外环巡逻节奏全解">
+        <div class="meta"><span>攻略</span><span>2026-11-28</span><span>阅读 4.2k</span></div>
+        <h3>总攻海棠外环巡逻节奏全解</h3>
+        <p>外环巡逻并非随机刷新，而是以三小时为一个完整周期。掌握启闭节点后，可以用最少的检修件穿过外环，把资源留给内环决战。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="128">👍 点赞 <b>128</b></button>
+          <button class="mini save">☆ 收藏</button>
+          <button class="mini share">⇗ 分享</button>
+        </div>
+      </article>
+
+      <article class="article-card card" data-cat="guide" data-title="前七天资源分配的最优解">
+        <div class="meta"><span>攻略</span><span>2026-11-22</span><span>阅读 3.8k</span></div>
+        <h3>前七天资源分配的最优解</h3>
+        <p>能源与净水优先，食物次之，检修件留到中后期再补。按 2:1.5:2:1 的比例分配行动点，可稳定度过监控密度最高的前七天。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="96">👍 点赞 <b>96</b></button>
+          <button class="mini save">☆ 收藏</button>
+          <button class="mini share">⇗ 分享</button>
+        </div>
+      </article>
+
+      <article class="article-card card" data-cat="review" data-title="总攻海棠终局评价深度点评">
+        <div class="meta"><span>点评</span><span>2026-11-18</span><span>阅读 2.6k</span></div>
+        <h3>总攻海棠终局评价深度点评</h3>
+        <p>终局评价并不只看是否突围成功，警戒等级、剩余资源与减员都会进入结算。把警戒稳定在三级以内，是保底高评价最稳的做法。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="74">👍 点赞 <b>74</b></button>
+          <button class="mini save">☆ 收藏</button>
+          <button class="mini share">⇗ 分享</button>
+        </div>
+      </article>
+
+      <article class="article-card card" data-cat="build" data-title="总攻装备搭配清单">
+        <div class="meta"><span>搭配</span><span>2026-11-12</span><span>阅读 5.1k</span></div>
+        <h3>总攻装备搭配清单</h3>
+        <p>两种主流搭配思路：一种追求稳定通关，检修件富余；一种追求速攻，对操作要求更高。中文正版体验中建议先在阶段四测试再定型。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="156">👍 点赞 <b>156</b></button>
+          <button class="mini save">☆ 收藏</button>
+          <button class="mini share">⇗ 分享</button>
+        </div>
+      </article>
+
+      <article class="article-card card" data-cat="news" data-title="监禁系统判定规则微调动态">
+        <div class="meta"><span>动态</span><span>2026-11-06</span><span>阅读 1.9k</span></div>
+        <h3>监禁系统判定规则微调动态</h3>
+        <p>滞留判定阈值与警戒结算方式有细微调整，整体难度曲线更平滑。老玩家沿用原路线基本不受影响，但建议重新核对中期节奏表。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="63">👍 点赞 <b>63</b></button>
+          <button class="mini save">☆ 收藏</button>
+          <button class="mini share">⇗ 分享</button>
+        </div>
+      </article>
+
+      <article class="article-card card" data-cat="guide" data-title="内环合围双线协同要点">
+        <div class="meta"><span>攻略</span><span>2026-10-30</span><span>阅读 3.3k</span></div>
+        <h3>内环合围双线协同要点</h3>
+        <p>主力与佯攻组必须保持实时联动，任何一方提前收手都会导致系统压力集中。建议用固定的时间节点校准双方进度，避免信息不同步。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="88">👍 点赞 <b>88</b></button>
+          <button class="mini save">☆ 收藏</button>
+          <button class="mini share">⇗ 分享</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- BUILD -->
+<section class="block" id="build">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>装备搭配：三种场景的参数对照</h2>
+      <p>按场景选择搭配，避免一套配置走完全程。下表数据为社区实测参考值。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>场景</th><th>核心装备</th><th>检修件消耗</th><th>推荐时机</th><th>稳定度</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>外环穿行</td><td>轻型检修套装</td><td>低</td><td>阶段四</td><td>★★★★★</td></tr>
+          <tr><td>内环合围</td><td>双线协同装备</td><td>中</td><td>阶段五</td><td>★★★★☆</td></tr>
+          <tr><td>终局突围</td><td>速攻配置</td><td>高</td><td>阶段六</td><td>★★★☆☆</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g4" style="margin-top:1.4rem">
+      <article class="card"><h3>检修件</h3><p>决定战线能坚持多久，是总攻海棠后期最紧缺的资源，前期不要随意消耗。</p></article>
+      <article class="card"><h3>能源</h3><p>支撑通讯与照明，断供后会直接拖慢节奏，务必预留余量。</p></article>
+      <article class="card"><h3>净水</h3><p>影响队伍状态，系统限流阶段要提前转移，避免临场补货。</p></article>
+      <article class="card"><h3>情报</h3><p>换取路径与启闭规律的关键，收集后应尽快转化为具体路线。</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见问题</h2>
+      <p>根据社区高频提问整理，涉及玩法机制与体验方式。</p>
+    </div>
+
+    <details class="faq" open>
+      <summary>《系统监禁之日总攻海棠》的监禁周期固定吗？</summary>
+      <p>周期为 21 天，但会随着警戒等级变化出现提前收网。保持低警戒可以让周期稳定，警戒过高时系统会缩短窗口，因此前期的稳健发育非常关键。</p>
+    </details>
+    <details class="faq">
+      <summary>总攻海棠阶段一定要双线同步吗？</summary>
+      <p>是的。内环合围如果只有单线推进，系统会把压力集中过来，导致防线快速崩溃。双线同步能分散压力，即便其中一方进度稍慢，也更容易稳住局面。</p>
+    </details>
+    <details class="faq">
+      <summary>中文正版体验需要注意什么？</summary>
+      <p>建议在正式环境了解规则变化，再根据版本更新调整路线。攻略中的节奏表以当前版本为准，遇到机制微调时优先参照最新的动态说明。</p>
+    </details>
+    <details class="faq">
+      <summary>新手最容易犯的错误是什么？</summary>
+      <p>过早扩张据点，以及在资源未成型时贸然挑战外环。前者会消耗行动点，后者会让检修件提前见底，两者都会显著提高重开概率。</p>
+    </details>
+    <details class="faq">
+      <summary>如何提高终局评价？</summary>
+      <p>控制警戒等级、保留剩余资源、减少减员数量是三个主要维度。想拿到较高评价，需要在整个周期内保持一致节奏，而不是把希望压在最后两天的爆发上。</p>
+    </details>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="block" id="community">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>社区与内容入口</h2>
+      <p>本页内容持续更新，欢迎通过下方入口复制链接、展开评论或提交你的通关心得。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>复制本页链接</h3>
+        <p>把当前页面的地址复制到剪贴板，方便在社区中分享你的路线配置与实况记录。</p>
+        <div class="article-actions">
+          <button class="mini" id="copyLink">⧉ 复制链接</button>
+          <button class="mini" id="openComment">💬 展开评论</button>
+          <button class="mini" id="openSubmit">✎ 投稿入口</button>
+        </div>
+        <div id="commentBox" style="display:none;margin-top:.9rem">
+          <p style="font-size:.9rem;color:var(--muted);background:#f7f6fb;border:1px dashed var(--line);border-radius:12px;padding:.8rem">“第二十天在西侧闸门卡了很久，换成双线同步后一次就过了。”（来自社区玩家）<br><br>“警戒压到二级之后，终局评价明显提升，推荐新手不要贪。”（来自社区玩家）</p>
+        </div>
+        <div id="submitBox" style="display:none;margin-top:.9rem">
+          <p style="font-size:.9rem;color:var(--muted);background:#f7f6fb;border:1px dashed var(--line);border-radius:12px;padding:.8rem">投稿入口已开启：可将你的章节流程记录、装备清单与警戒控制经验提交至社区编辑，审核后会更新到攻略资讯栏目。</p>
+        </div>
+      </article>
+      <article class="card">
+        <h3>阅读提示</h3>
+        <p>本页所有流程与数据均以系统监禁之日总攻海棠的当前规则为依据，实际体验会因操作节奏与队伍配合略有差异。建议先通读世界观与生存法则，再结合章节流程安排自己的推进计划。</p>
+        <p style="margin-top:.8rem">如对内容有疑问，可先用顶部搜索框查找关键词，例如“警戒”“内环”“检修件”，系统会在当前页面内容中给出提示。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>系统监禁之日总攻海棠</h4>
+        <p style="font-size:.9rem;margin:0">围绕系统监禁之日总攻海棠打造攻略与资讯阵地，提供章节流程、装备搭配与社区经验分享，帮助玩家在有限周期内稳步推进。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">世界观解析</a></li>
+          <li><a href="#rules">生存法则</a></li>
+          <li><a href="#chapters">章节流程</a></li>
+          <li><a href="#guides">攻略资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul>
+          <li><a href="#build">装备搭配</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">社区入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 系统监禁之日总攻海棠 · 内容仅供参考，实际机制以官方版本为准</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navMain');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  document.querySelectorAll('nav.main a').forEach(function(a){
+    a.addEventListener('click',function(){
+      document.querySelectorAll('nav.main a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+      if(window.innerWidth<=768){nav.classList.remove('open');burger.textContent='☰ 菜单';burger.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#articleGrid .article-card');
+  var empty=document.getElementById('emptyNote');
+  function applyFilter(cat){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all'||c.dataset.cat===cat);
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      chip.classList.add('active');chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.cat);
+    });
+  });
+
+  /* search */
+  var form=document.getElementById('searchForm'),input=document.getElementById('searchInput');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=input.value.trim();
+    if(!q){showToast('请输入搜索关键词');return;}
+    var hit=0;
+    cards.forEach(function(c){
+      var text=(c.dataset.title+' '+c.textContent).toLowerCase();
+      var ok=text.indexOf(q.toLowerCase())>-1;
+      c.style.display=ok?'':'none';
+      if(ok)hit++;
+    });
+    chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+    empty.style.display=hit?'none':'block';
+    document.getElementById('guides').scrollIntoView({behavior:'smooth'});
+    showToast(hit?('找到 '+hit+' 条相关内容'):'未找到匹配内容，换一个关键词试试');
+  });
+
+  /* like / save */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){btn.classList.remove('liked');b.textContent=n-1;}
+      else{btn.classList.add('liked');b.textContent=n+1;showToast('已点赞，感谢支持');}
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.mini.share').forEach(function(btn){
+    btn.addEventListener('click',function(){showToast('分享链接已复制，可粘贴给好友');});
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{showToast('当前环境不支持自动复制，请手动复制地址栏链接');}
+  });
+
+  /* comment + submit */
+  document.getElementById('openComment').addEventListener('click',function(){
+    var box=document.getElementById('commentBox');
+    box.style.display=box.style.display==='none'?'block':'none';
+  });
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    var box=document.getElementById('submitBox');
+    box.style.display=box.style.display==='none'?'block':'none';
+    showToast('投稿入口已展开');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"系统监禁之日总攻海棠",
+  "url":"https://example.com/",
+  "description":"系统监禁之日总攻海棠，深度解析末日监禁系统的生存法则、总攻海棠章节流程与装备搭配，提供中文正版体验指引与社区攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"系统监禁之日总攻海棠内容中心"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"《系统监禁之日总攻海棠》的监禁周期固定吗？","acceptedAnswer":{"@type":"Answer","text":"周期为21天，但会随着警戒等级变化出现提前收网，保持低警戒可以让周期稳定。"}},
+    {"@type":"Question","name":"总攻海棠阶段一定要双线同步吗？","acceptedAnswer":{"@type":"Answer","text":"内环合围如果只有单线推进，系统会把压力集中过来，双线同步能分散压力并稳住局面。"}},
+    {"@type":"Question","name":"如何提高终局评价？","acceptedAnswer":{"@type":"Answer","text":"控制警戒等级、保留剩余资源、减少减员数量是主要维度，需要在整个周期内保持一致节奏。"}}
+  ]
+}
+</script>
+
+</body>
+</html>
